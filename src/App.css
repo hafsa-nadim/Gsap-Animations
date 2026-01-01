@@ -1,0 +1,20 @@
+.box1{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    border-radius: 50%;
+    box-shadow: 30px 0 20px gray;
+}
+.box1:hover{
+    background-color: cadetblue;
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(255, 191, 102);
+    border-radius: 50%;
+    box-shadow: 30px 0 20px gray;
+}
+.box2:hover{
+    background-color: rgb(194, 152, 0);
+}
